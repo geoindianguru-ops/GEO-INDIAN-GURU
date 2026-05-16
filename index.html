@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>GEO INDIAN GURU</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+<div class="globe"></div>
+</div>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage" class="center">
+
+<img src="logo.png" class="logo">
+
+<h1>GEO INDIAN GURU</h1>
+
+<input id="email" placeholder="Email">
+<input type="password" id="password" placeholder="Password">
+
+<button onclick="login()">LOGIN</button>
+
+<p class="link" onclick="showRegister()">Register</p>
+<p class="link" onclick="adminLogin()">Admin Login</p>
+
+</div>
+
+<!-- REGISTER -->
+<div id="registerPage" class="hide center">
+
+<h2>Create Account</h2>
+
+<input id="regEmail" placeholder="Email">
+<input type="password" id="regPass" placeholder="Password">
+
+<button onclick="register()">Register</button>
+
+</div>
+
+<!-- HOME PAGE -->
+<div id="homePage" class="hide">
+
+<header>
+<h2>GEO INDIAN GURU</h2>
+
+<nav>
+<button onclick="openTab('home')">Home</button>
+<button onclick="openTab('video')">Video</button>
+<button onclick="openTab('image')">Image</button>
+<button onclick="openTab('about')">About</button>
+</nav>
+
+<div onclick="logout()">👤</div>
+</header>
+
+<div id="home" class="tab">Welcome to GEO INDIAN GURU</div>
+
+<div id="video" class="tab hide">
+<div id="videoList"></div>
+</div>
+
+<div id="image" class="tab hide">
+<div id="imageList"></div>
+</div>
+
+<div id="about" class="tab hide">
+Geography Learning Platform
+<br><br>
+<a href="https://www.youtube.com/channel/UCyKB9MIYyRf3yh7mpa5kTXw/" target="_blank">
+Visit YouTube Channel
+</a>
+</div>
+
+</div>
+
+<!-- ADMIN PANEL -->
+<div id="adminPanel" class="hide center">
+
+<h2>ADMIN PANEL</h2>
+
+<input id="videoURL" placeholder="Video URL">
+<button onclick="addVideo()">Upload Video</button>
+
+<input id="imageURL" placeholder="Image URL">
+<button onclick="addImage()">Upload Image</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
